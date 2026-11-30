@@ -941,10 +941,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@hawtio/camel-model-v4_22@npm:@hawtio/camel-model@~4.22.1":
-  version: 4.22.1
-  resolution: "@hawtio/camel-model@npm:4.22.1"
-  checksum: 10/1102662759da90665cc4e1e30caa6c13c94e09f1f07c8ef60f59a6773c762c01753e94ae3837651d63129ffcf5197d89e2425b621b4b807039be0ad21977b908
+"@hawtio/camel-model-v4_22@npm:@hawtio/camel-model@~4.22.3":
+  version: 4.22.3
+  resolution: "@hawtio/camel-model@npm:4.22.3"
+  checksum: 10/14770de1594ba44b7b49a998d281db25168563d00ada63511c558cacdc8007a9b82659c764001b79f013adb905bbf19839b2446d97ae6cf96dbdf8eaa38863d5
   languageName: node
   linkType: hard
 
@@ -972,7 +972,7 @@ __metadata:
   resolution: "@hawtio/react@workspace:packages/hawtio"
   dependencies:
     "@hawtio/camel-model-v4_18": "npm:@hawtio/camel-model@~4.18.5"
-    "@hawtio/camel-model-v4_22": "npm:@hawtio/camel-model@~4.22.1"
+    "@hawtio/camel-model-v4_22": "npm:@hawtio/camel-model@~4.22.3"
     "@jolokia.js/simple": "npm:^2.6.1"
     "@module-federation/utilities": "npm:^3.1.83"
     "@monaco-editor/react": "npm:^4.7.0"
