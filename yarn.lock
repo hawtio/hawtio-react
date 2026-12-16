@@ -510,7 +510,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@conventional-changelog/git-client@npm:3.1.0, @conventional-changelog/git-client@npm:^3.1.0":
+"@conventional-changelog/git-client@npm:3.1.0":
   version: 3.1.0
   resolution: "@conventional-changelog/git-client@npm:3.1.0"
   dependencies:
@@ -529,7 +529,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@conventional-changelog/git-client@npm:^3.1.2":
+"@conventional-changelog/git-client@npm:^3.1.2, @conventional-changelog/git-client@npm:^3.2.0":
   version: 3.2.0
   resolution: "@conventional-changelog/git-client@npm:3.2.0"
   dependencies:
@@ -548,7 +548,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@conventional-changelog/template@npm:1.4.0, @conventional-changelog/template@npm:^1.4.0":
+"@conventional-changelog/template@npm:1.4.1":
+  version: 1.4.1
+  resolution: "@conventional-changelog/template@npm:1.4.1"
+  checksum: 10/330db857f8652aed2882fd8b53913d83ae6aa5942168fa17a0908e1a5667d6f80499032c0dec81e3caa0640353fadde3a15c15c701578a57cd2a229a8cf461d7
+  languageName: node
+  linkType: hard
+
+"@conventional-changelog/template@npm:^1.4.0":
   version: 1.4.0
   resolution: "@conventional-changelog/template@npm:1.4.0"
   checksum: 10/dac527b0eb01ff4b2457b560f3fb61e24c8797cd5e7cafe4d4561454352714d8aec4d39092a15da068fc082878b1713a589cfd8471267f340f9a78c28057d74b
@@ -935,7 +942,7 @@ __metadata:
     "@types/express": "npm:^5.0.6"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^26.6.11"
-    commit-and-tag-version: "npm:^13.5.0"
+    commit-and-tag-version: "npm:^13.6.0"
     concurrently: "npm:^10.1.0"
     express: "npm:^5.2.1"
     jest: "npm:^30.5.2"
@@ -1005,7 +1012,7 @@ __metadata:
     "@types/node": "npm:^26.6.11"
     "@types/react": "npm:^18.3.31"
     "@types/react-dom": "npm:^18.3.7"
-    commit-and-tag-version: "npm:^13.5.0"
+    commit-and-tag-version: "npm:^13.6.0"
     dagre: "npm:^0.8.5"
     dompurify: "npm:^3.5.1"
     eventemitter3: "npm:^5.0.4"
@@ -5400,29 +5407,29 @@ __metadata:
   languageName: node
   linkType: hard
 
-"commit-and-tag-version@npm:^13.5.0":
-  version: 13.5.0
-  resolution: "commit-and-tag-version@npm:13.5.0"
+"commit-and-tag-version@npm:^13.6.0":
+  version: 13.6.0
+  resolution: "commit-and-tag-version@npm:13.6.0"
   dependencies:
     "@conventional-changelog/git-client": "npm:3.1.0"
-    "@conventional-changelog/template": "npm:1.4.0"
+    "@conventional-changelog/template": "npm:1.4.1"
     chalk: "npm:^6.0.1"
     conventional-changelog: "npm:8.1.3"
     conventional-changelog-config-spec: "npm:2.1.0"
-    conventional-changelog-conventionalcommits: "npm:10.4.0"
-    conventional-recommended-bump: "npm:12.1.0"
+    conventional-changelog-conventionalcommits: "npm:10.4.1"
+    conventional-recommended-bump: "npm:12.1.1"
     detect-indent: "npm:^7.0.2"
     detect-newline: "npm:^4.0.1"
     dotgitignore: "npm:^2.1.0"
-    fast-xml-parser: "npm:^5.11.2"
+    fast-xml-parser: "npm:^5.12.1"
     figures: "npm:^6.1.0"
     find-up: "npm:^8.0.0"
-    semver: "npm:^7.7.2"
-    yaml: "npm:^2.9.0"
+    semver: "npm:^7.8.6"
+    yaml: "npm:^2.9.1"
     yargs: "npm:^18.2.0"
   bin:
     commit-and-tag-version: bin/cli.js
-  checksum: 10/0c71b4956b58e4d2bb2c64b42f30619a669632ff664dac20e295d6f6e1a05d3397c7476dd8b964ce2b15218aeb95a9f3984497b68159f8ec129dcd0c2d1432d1
+  checksum: 10/1025f5dd29f6b110abd413ea62a8fb643a53e9d8b50865a179ef93d67d647ce80ded63d96a3c0604d289afb6eb2bf33538112a6c43f6db57f9de15369995873f
   languageName: node
   linkType: hard
 
@@ -5533,12 +5540,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"conventional-changelog-conventionalcommits@npm:10.4.0":
-  version: 10.4.0
-  resolution: "conventional-changelog-conventionalcommits@npm:10.4.0"
+"conventional-changelog-conventionalcommits@npm:10.4.1":
+  version: 10.4.1
+  resolution: "conventional-changelog-conventionalcommits@npm:10.4.1"
   dependencies:
     "@conventional-changelog/template": "npm:^1.4.0"
-  checksum: 10/e277c5e7226fc108478d5b67c6a581673b3443e022cfa3eea300e6ddf2683a93690048f9f07fb4e24b01ef174ab77c6cf04406b21afb70f9de5a7a61cb6acecf
+  checksum: 10/87e4e726b1f34bf56227bfc2b4c156a287ff858d6c47cdf418ac20d5cd2813ef13b18cb7a01628813e4f354df36179213dad321401d61897feeb27c7db1e358a
   languageName: node
   linkType: hard
 
@@ -5590,18 +5597,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"conventional-commits-parser@npm:^7.1.0":
-  version: 7.1.0
-  resolution: "conventional-commits-parser@npm:7.1.0"
-  dependencies:
-    "@simple-libs/stream-utils": "npm:^2.0.0"
-    argue-cli: "npm:^3.1.0"
-  bin:
-    conventional-commits-parser: ./dist/cli/index.js
-  checksum: 10/53ae3939469602f5767870a5417952aea6fb68cb602706e680a1df826f39ed381eaef2e99fe7e06ff9df040dc6f5ada4eb923004b3b50bb584fb8e65f749bb69
-  languageName: node
-  linkType: hard
-
 "conventional-commits-parser@npm:^7.1.2":
   version: 7.1.4
   resolution: "conventional-commits-parser@npm:7.1.4"
@@ -5614,18 +5609,30 @@ __metadata:
   languageName: node
   linkType: hard
 
-"conventional-recommended-bump@npm:12.1.0":
-  version: 12.1.0
-  resolution: "conventional-recommended-bump@npm:12.1.0"
+"conventional-commits-parser@npm:^7.1.4":
+  version: 7.1.5
+  resolution: "conventional-commits-parser@npm:7.1.5"
   dependencies:
-    "@conventional-changelog/git-client": "npm:^3.1.0"
+    "@simple-libs/stream-utils": "npm:^2.0.0"
+    argue-cli: "npm:^3.1.0"
+  bin:
+    conventional-commits-parser: ./dist/cli/index.js
+  checksum: 10/7fed5fec3fd49db1b534cb468e3ec7768a9ccebdb6c74cd6e1c68af75e5cadf79ab8d779e24b0a04daf9ee88067417a38e01c365e54cb4a9a48c991438a86020
+  languageName: node
+  linkType: hard
+
+"conventional-recommended-bump@npm:12.1.1":
+  version: 12.1.1
+  resolution: "conventional-recommended-bump@npm:12.1.1"
+  dependencies:
+    "@conventional-changelog/git-client": "npm:^3.2.0"
     argue-cli: "npm:^3.1.0"
     conventional-changelog-preset-loader: "npm:^6.0.1"
     conventional-commits-filter: "npm:^6.0.1"
-    conventional-commits-parser: "npm:^7.1.0"
+    conventional-commits-parser: "npm:^7.1.4"
   bin:
     conventional-recommended-bump: ./dist/cli/index.js
-  checksum: 10/48819c690c81aa00411b4491cc0bf13f42a3aec07f3cea16bb3ca6b6ea7d5479c3406561f364ff66e210fa81d4a6bd9fe749df32ff9c4ab8964533bbab634081
+  checksum: 10/ff1a80edc1b11a441c604aa08277570a045da9d77efb11b70aa0f85908c47ba0b855dea34b19bdfce8ec06addab9bf10e97f03cb5fe5239e08450616a31fad1e
   languageName: node
   linkType: hard
 
@@ -6877,7 +6884,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"fast-xml-parser@npm:^5.11.2":
+"fast-xml-parser@npm:^5.12.1":
   version: 5.12.1
   resolution: "fast-xml-parser@npm:5.12.1"
   dependencies:
@@ -10810,6 +10817,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"semver@npm:^7.8.6":
+  version: 7.8.6
+  resolution: "semver@npm:7.8.6"
+  bin:
+    semver: bin/semver.js
+  checksum: 10/76fd62a781a9c58464e4d4b1b9c99c404063d8133fff8a0753e66b1bd826bfb720d843664e7ab1268c0fb7134d04df9f3b8788eb2f1000c509648e0eeac03921
+  languageName: node
+  linkType: hard
+
 "send@npm:^1.1.0, send@npm:^1.2.0":
   version: 1.2.0
   resolution: "send@npm:1.2.0"
@@ -12952,12 +12968,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"yaml@npm:^2.9.0":
-  version: 2.9.0
-  resolution: "yaml@npm:2.9.0"
+"yaml@npm:^2.9.1":
+  version: 2.9.1
+  resolution: "yaml@npm:2.9.1"
   bin:
     yaml: bin.mjs
-  checksum: 10/9a95e8e08651c3d292ab6a5befeb5f57b76801caa097c75bb45c9a70ce19c1b11f57e87a6ef84a579ea070ed2c2c8ac541c88c0ae684d544d5f42c7e77d11b7b
+  checksum: 10/123c5e56a26f4962d3d5954971b2071a533d17041e00ae9ff6a5e634aed2503639bbdeea143b1610eac29613aad95a3a1d10f5fbda87b92203c039ce63934295
   languageName: node
   linkType: hard
 
