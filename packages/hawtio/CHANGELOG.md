@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [2.5.0](https://github.com/hawtio/hawtio-react/compare/v2.4.3...v2.5.0) (2026-12-16)
+
+### Features
+
+* **jolokia:** reuse version response ([b7ede23](https://github.com/hawtio/hawtio-react/commit/b7ede2349b29664a2738952cc019c7aa279e55e4))
+* **jolokia:** send processing parameters in the POST body ([6ac9a47](https://github.com/hawtio/hawtio-react/commit/6ac9a47a57449cdbd5b31217a576a36ff0c97695))
+
 ## [2.4.3](https://github.com/hawtio/hawtio-react/compare/v2.4.2...v2.4.3) (2026-11-30)
 
 ## [2.4.2](https://github.com/hawtio/hawtio-react/compare/v2.4.1...v2.4.2) (2026-11-24)
