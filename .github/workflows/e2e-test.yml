@@ -4,6 +4,7 @@ on:
   pull_request:
     branches:
       - main
+      - 2.4.x
       - 2.2.x
       - 1.x
     paths-ignore:
@@ -16,6 +17,7 @@ on:
   push:
     branches:
       - main
+      - 2.4.x
       - 2.2.x
       - 1.x
     paths-ignore:
@@ -200,6 +202,9 @@ jobs:
           # Map hawtio-react branch to corresponding hawtio/hawtio branch
           case "$CURRENT_BRANCH" in
             "main")
+              hawtio_branch="main"
+              ;;
+            "2.4.x")
               hawtio_branch="main"
               ;;
             "2.2.x")
