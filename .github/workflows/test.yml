@@ -24,10 +24,6 @@ permissions:
 jobs:
   test:
     runs-on: ubuntu-latest
-    strategy:
-      fail-fast: false
-      matrix:
-        node: ['20', '22']
     steps:
       - name: Checkout code
         uses: actions/checkout@v7
@@ -36,9 +32,10 @@ jobs:
       - name: Set up Node
         uses: actions/setup-node@v7
         with:
-          node-version: ${{ matrix.node }}
-      - name: Enable yarn v4
+          node-version: 26
+      - name: Enable Corepack
         run: |
+          npm install -g corepack
           corepack enable
           yarn -v
       - name: Get yarn cache directory path

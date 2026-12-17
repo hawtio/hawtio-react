@@ -19,9 +19,10 @@ jobs:
       - name: Set up Node
         uses: actions/setup-node@v7
         with:
-          node-version: 22
-      - name: Enable yarn v4
+          node-version: 26
+      - name: Enable Corepack
         run: |
+          npm install -g corepack
           corepack enable
           yarn -v
       - name: Get yarn cache directory path
