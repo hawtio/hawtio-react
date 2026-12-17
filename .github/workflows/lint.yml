@@ -4,11 +4,13 @@ on:
   pull_request:
     branches:
       - main
+      - 2.4.x
       - 2.2.x
       - 1.x
   push:
     branches:
       - main
+      - 2.4.x
       - 2.2.x
       - 1.x
 
