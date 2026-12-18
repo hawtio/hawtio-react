@@ -1,0 +1,17 @@
+<routes xmlns="http://camel.apache.org/schema/spring">
+  <route id="routeWithErrorHandler">
+    <errorHandler>
+      <noErrorHandler/>
+    </errorHandler>
+    <from uri="direct:a"/>
+    <filter>
+      <simple>${header.foo} == 'bar'</simple>
+      <log message="filtered"/>
+    </filter>
+    <to uri="direct:b"/>
+  </route>
+  <route id="otherRoute">
+    <from uri="direct:b"/>
+    <to uri="mock:result"/>
+  </route>
+</routes>
