@@ -174,6 +174,11 @@ class VisualizationService {
      */
     let routeIdx = -1
     for (const routeElement of Array.from(parent.children)) {
+      // The route-level errorHandler is route configuration, not a processing step.
+      // Camel dumps it before <from>, so it must not become a node of the diagram.
+      if (parentNodeName === 'route' && routeElement.localName === 'errorHandler') {
+        continue
+      }
       const id: string = nodeDatas.length + ''
       routeIdx++
       // from acts as a parent even though its a previous sibling :)
@@ -261,7 +266,8 @@ class VisualizationService {
         rid = null
         nodeDatas.push(nodeData)
         const isParallelMulticastParent = (parentNodeName === 'multicast' && parentNode?.isParallel) || false
-        if (parentId !== null && parentId !== id) {
+        // Only link to an existing node: before <from> there is no parent node yet
+        if (parentId !== null && parentId !== '' && parentId !== id) {
           if (siblingNodes.length === 0 || parentNodeName === 'choice' || isParallelMulticastParent) {
             links.push({ id: parentId + '-' + id, source: parentId + '', target: id })
             if (isParallelMulticastParent) {

@@ -19,6 +19,9 @@ describe('visualization-service', () => {
   const multicastRoutesXmlPath = path.resolve(__dirname, '../testdata', 'camel-multicast-route.xml')
   const multicastRouteXml = fs.readFileSync(multicastRoutesXmlPath, { encoding: 'utf8', flag: 'r' })
 
+  const errorHandlerRoutesXmlPath = path.resolve(__dirname, '../testdata', 'camel-route-with-error-handler.xml')
+  const errorHandlerRouteXml = fs.readFileSync(errorHandlerRoutesXmlPath, { encoding: 'utf8', flag: 'r' })
+
   describe('loadRouteXmlNodes', () => {
     test('nodes and edges were correctly loaded from the file', async () => {
       const node = new MBeanNode(null, 'test', true)
@@ -70,6 +73,38 @@ describe('visualization-service', () => {
       expect(edges[3]!.target).toEqual(camelNodes[4]!.id)
       expect(edges[4]!.target).toEqual(camelNodes[4]!.id)
       expect((camelNodes[4]!.data as CamelNodeData).uri).toEqual('direct:outside') // Each 'to' node inside multicast should have its own link
+    })
+  })
+
+  describe('route with route-level errorHandler', () => {
+    test('should not render the errorHandler as a node nor link it to a non-existing node', async () => {
+      const node = new MBeanNode(null, 'test', true)
+      const { camelNodes, edges } = await visualizationService.loadRouteXmlNodes(node, errorHandlerRouteXml)
+
+      const types = camelNodes.map(n => n.data.type)
+      expect(types).toEqual(['from', 'filter', 'log', 'to', 'from', 'to'])
+
+      const nodeIds = camelNodes.map(n => n.id)
+      edges.forEach(edge => {
+        expect(nodeIds).toContain(edge.source)
+        expect(nodeIds).toContain(edge.target)
+      })
+
+      expect(edges.map(e => `${e.source}-${e.target}`)).toEqual(['0-1', '1-2', '2-3', '4-5'])
+      expect(camelNodes[0]!.data.routeIdx).toBe(0)
+      expect(camelNodes[1]!.data.routeIdx).toBe(1)
+    })
+
+    test('should layout the diagram without throwing', async () => {
+      const node = new MBeanNode(null, 'test', true)
+      const { camelNodes, edges } = await visualizationService.loadRouteXmlNodes(node, errorHandlerRouteXml)
+
+      const { layoutedNodes } = visualizationService.getLayoutedElements(camelNodes, edges)
+      expect(layoutedNodes.length).toBe(camelNodes.length)
+      layoutedNodes.forEach(n => {
+        expect(Number.isFinite(n.position.x)).toBe(true)
+        expect(Number.isFinite(n.position.y)).toBe(true)
+      })
     })
   })
 
