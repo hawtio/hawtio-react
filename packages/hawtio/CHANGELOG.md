@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [2.5.1](https://github.com/hawtio/hawtio-react/compare/v2.5.0...v2.5.1) (2026-12-22)
+
+### Bug Fixes
+
+* **camel:** route diagram crashes when a route has a route-level errorHandler ([3f9b15f](https://github.com/hawtio/hawtio-react/commit/3f9b15f343c334b6793eaa6a1e471bd794de56c6))
+
 ## [2.5.0](https://github.com/hawtio/hawtio-react/compare/v2.4.3...v2.5.0) (2026-12-16)
 
 ### Features
