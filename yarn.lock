@@ -510,26 +510,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@conventional-changelog/git-client@npm:3.1.0":
-  version: 3.1.0
-  resolution: "@conventional-changelog/git-client@npm:3.1.0"
-  dependencies:
-    "@simple-libs/child-process-utils": "npm:^2.0.0"
-    "@simple-libs/stream-utils": "npm:^2.0.0"
-    semver: "npm:^7.5.2"
-  peerDependencies:
-    conventional-commits-filter: ^6.0.1
-    conventional-commits-parser: ^7.0.1
-  peerDependenciesMeta:
-    conventional-commits-filter:
-      optional: true
-    conventional-commits-parser:
-      optional: true
-  checksum: 10/41e6dc3e24d47eae5355aa42f54cecade0fb103772cd917e9df13bfc667877c1cc94a9ad9127bb3605d35783ce72d5b62715d7f60b7c9259513ea0d2628d3107
-  languageName: node
-  linkType: hard
-
-"@conventional-changelog/git-client@npm:^3.1.2, @conventional-changelog/git-client@npm:^3.2.0":
+"@conventional-changelog/git-client@npm:3.2.0, @conventional-changelog/git-client@npm:^3.1.2, @conventional-changelog/git-client@npm:^3.2.0":
   version: 3.2.0
   resolution: "@conventional-changelog/git-client@npm:3.2.0"
   dependencies:
@@ -942,7 +923,7 @@ __metadata:
     "@types/express": "npm:^5.0.6"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^26.6.12"
-    commit-and-tag-version: "npm:^13.6.0"
+    commit-and-tag-version: "npm:^13.6.1"
     concurrently: "npm:^10.1.0"
     express: "npm:^5.2.1"
     jest: "npm:^30.5.2"
@@ -1012,7 +993,7 @@ __metadata:
     "@types/node": "npm:^26.6.12"
     "@types/react": "npm:^18.3.31"
     "@types/react-dom": "npm:^18.3.7"
-    commit-and-tag-version: "npm:^13.6.0"
+    commit-and-tag-version: "npm:^13.6.1"
     dagre: "npm:^0.8.5"
     dompurify: "npm:^3.5.1"
     eventemitter3: "npm:^5.0.4"
@@ -5407,11 +5388,11 @@ __metadata:
   languageName: node
   linkType: hard
 
-"commit-and-tag-version@npm:^13.6.0":
-  version: 13.6.0
-  resolution: "commit-and-tag-version@npm:13.6.0"
+"commit-and-tag-version@npm:^13.6.1":
+  version: 13.6.1
+  resolution: "commit-and-tag-version@npm:13.6.1"
   dependencies:
-    "@conventional-changelog/git-client": "npm:3.1.0"
+    "@conventional-changelog/git-client": "npm:3.2.0"
     "@conventional-changelog/template": "npm:1.4.1"
     chalk: "npm:^6.0.1"
     conventional-changelog: "npm:8.1.3"
@@ -5426,10 +5407,10 @@ __metadata:
     find-up: "npm:^8.0.0"
     semver: "npm:^7.8.6"
     yaml: "npm:^2.9.1"
-    yargs: "npm:^18.2.0"
+    yargs: "npm:^18.2.1"
   bin:
     commit-and-tag-version: bin/cli.js
-  checksum: 10/1025f5dd29f6b110abd413ea62a8fb643a53e9d8b50865a179ef93d67d647ce80ded63d96a3c0604d289afb6eb2bf33538112a6c43f6db57f9de15369995873f
+  checksum: 10/e9b6daa779ce78331d429b1a3bc751023aecafe993b460781b86283bc78bde9b8d10154a4f84ba21231e03dcd787e90d1b886ff44bbe9465bf17bf62656a72e5
   languageName: node
   linkType: hard
 
@@ -10840,7 +10821,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"semver@npm:^7.3.5, semver@npm:^7.5.2, semver@npm:^7.5.3, semver@npm:^7.5.4, semver@npm:^7.6.3, semver@npm:^7.7.2, semver@npm:^7.7.3, semver@npm:^7.8.5, semver@npm:^7.8.6":
+"semver@npm:^7.3.5, semver@npm:^7.5.3, semver@npm:^7.5.4, semver@npm:^7.6.3, semver@npm:^7.7.2, semver@npm:^7.7.3, semver@npm:^7.8.5, semver@npm:^7.8.6":
   version: 7.8.6
   resolution: "semver@npm:7.8.6"
   bin:
@@ -13029,7 +13010,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"yargs@npm:18.2.0, yargs@npm:^18.2.0":
+"yargs@npm:18.2.0":
   version: 18.2.0
   resolution: "yargs@npm:18.2.0"
   dependencies:
@@ -13055,6 +13036,20 @@ __metadata:
     y18n: "npm:^5.0.5"
     yargs-parser: "npm:^21.1.1"
   checksum: 10/abb3e37678d6e38ea85485ed86ebe0d1e3464c640d7d9069805ea0da12f69d5a32df8e5625e370f9c96dd1c2dc088ab2d0a4dd32af18222ef3c4224a19471576
+  languageName: node
+  linkType: hard
+
+"yargs@npm:^18.2.1":
+  version: 18.2.1
+  resolution: "yargs@npm:18.2.1"
+  dependencies:
+    cliui: "npm:^9.0.1"
+    escalade: "npm:^3.1.1"
+    get-caller-file: "npm:^2.0.5"
+    string-width: "npm:^8.2.1"
+    y18n: "npm:^5.0.5"
+    yargs-parser: "npm:^22.0.0"
+  checksum: 10/abdcc721f49e61c0d33eafea65962cdbb8cb7efe563ef94dcc013ea79138415c639997c6873c0ef14e99cf3feeb99b2a8a2e5559670f280566b8a5cae64189f1
   languageName: node
   linkType: hard
 
