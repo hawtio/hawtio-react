@@ -1006,7 +1006,7 @@ __metadata:
     "@testing-library/jest-dom": "npm:^8.0.0"
     "@testing-library/react": "npm:^16.3.3"
     "@testing-library/user-event": "npm:^14.6.15"
-    "@thumbmarkjs/thumbmarkjs": "npm:^1.13.0"
+    "@thumbmarkjs/thumbmarkjs": "npm:^1.13.1"
     "@types/dagre": "npm:^0.7.54"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^26.6.12"
@@ -3056,10 +3056,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@thumbmarkjs/thumbmarkjs@npm:^1.13.0":
-  version: 1.13.0
-  resolution: "@thumbmarkjs/thumbmarkjs@npm:1.13.0"
-  checksum: 10/753dfc07017e28d860287e44d46a029280b645fa0d552c184af5d5f89ca4938cc210579e7649c10bc56c1ebbffe160952f98bc4fa79ea234e7e46a04d094339b
+"@thumbmarkjs/thumbmarkjs@npm:^1.13.1":
+  version: 1.13.1
+  resolution: "@thumbmarkjs/thumbmarkjs@npm:1.13.1"
+  checksum: 10/ac9e5c1733b10b3c2d54d739409b64aebb008b7c66ba79c2d60e026593642aa173f15a24e3c23619217ad00188054ff01b843e60c5db4d8babef0603616882ce
   languageName: node
   linkType: hard
 
