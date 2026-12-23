@@ -977,7 +977,7 @@ __metadata:
     concurrently: "npm:^10.1.0"
     eslint: "npm:^10.11.0"
     eslint-config-prettier: "npm:^10.2.0"
-    eslint-plugin-import-x: "npm:^4.20.1"
+    eslint-plugin-import-x: "npm:^4.20.4"
     eslint-plugin-react-hooks: "npm:^7.1.1"
     eslint-plugin-testing-library: "npm:^7.16.3"
     prettier: "npm:^3.10.2"
@@ -6548,9 +6548,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-plugin-import-x@npm:^4.20.1":
-  version: 4.20.1
-  resolution: "eslint-plugin-import-x@npm:4.20.1"
+"eslint-plugin-import-x@npm:^4.20.4":
+  version: 4.20.4
+  resolution: "eslint-plugin-import-x@npm:4.20.4"
   dependencies:
     cjs-module-lexer: "npm:^2.2.1"
     comment-parser: "npm:^1.4.1"
@@ -6574,7 +6574,7 @@ __metadata:
       optional: true
     eslint-import-resolver-node:
       optional: true
-  checksum: 10/7d020e8dfa56359f2d2f144ae9c9d4720c3bffa8aa4af9462269f3cf576f07a163b7a4c14085b41e48af945d54f9e72f4f4b8ce42b86e8ff8287132122266c19
+  checksum: 10/06388a9a581424fa3930cc03adcef7171e7ad91d8c7c483925064e2e47a5bd6355a5ba7f9eed2fe02ffc90d5da50667a66d526e4b7ba60e9424a1b0e7f0449a5
   languageName: node
   linkType: hard
 
